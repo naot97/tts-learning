@@ -1,0 +1,8 @@
+datasets/*
+!datasets/.gitkeep
+*.wav
+*.pt
+*.ckpt
+*.mp4
+!sessions/W1_L4/audio/**/*.wav
+__pycache__/
